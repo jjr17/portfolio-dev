@@ -1,0 +1,22 @@
+.container {
+  width: 1366px;
+  height: 2934px;
+}
+
+.tags ul li {
+  list-style: none;
+}
+
+.title {
+  margin-top: 20px;
+}
+
+a {
+  text-decoration: none;
+  color: var(--gray-200);
+  font: var(--text-md);
+}
+
+.links button:hover {
+  border: 1px solid var(--blue);
+}
